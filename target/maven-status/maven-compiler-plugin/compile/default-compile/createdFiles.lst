@@ -1,0 +1,7 @@
+br\com\biblioteca\model\Usuario.class
+br\com\biblioteca\service\Relogio.class
+br\com\biblioteca\model\Livro.class
+br\com\biblioteca\service\BibliotecaService.class
+br\com\biblioteca\model\Emprestimo.class
+br\com\biblioteca\service\EmailService.class
+br\com\biblioteca\repository\InMemoryEmprestimoRepository.class
